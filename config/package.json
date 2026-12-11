@@ -1,0 +1,15 @@
+{
+  "build": "d76c-46dbbe",
+  "stack": [
+    "javascript",
+    "lua",
+    "go"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 121,
+  "rev": "7e6t-6bc4"
+}
