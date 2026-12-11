@@ -1,0 +1,8 @@
+{
+  "name": "genshin-impact-companion",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test", "start": "node index.js"},
+  "rev": "zx6p-f8eb"
+}
